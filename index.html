@@ -194,6 +194,45 @@ body[data-pg="p-partenaires"]{--accent:#e6cf93;--accent-2:#c9ab5d;--acrgb:230,20
 body[data-pg="p-rejoindre"]{--accent:#ff6b57;--accent-2:#d9432e;--acrgb:255,107,87;--ac2rgb:217,67,46;--accent-ink:#fff}
 .pill{display:block;width:fit-content;max-width:92vw;margin:0 auto 18px;font-size:12.5px;font-weight:600;letter-spacing:.05em;color:var(--accent);border:1px solid rgba(var(--acrgb),.4);background:rgba(var(--acrgb),.08);padding:7px 14px;border-radius:999px}
 #plabel{position:fixed;left:18px;bottom:16px;z-index:30;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);background:rgba(4,6,15,.6);border:1px solid rgba(var(--acrgb),.35);padding:7px 13px;border-radius:999px;pointer-events:none}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+body[data-pg="p-externes"]{--accent:#7aa2ff;--accent-2:#4a6fe0;--acrgb:122,162,255;--ac2rgb:74,111,224;--ar:122,162,255}
+.nav-links{gap:22px}
+.price{font-size:clamp(40px,7vw,60px);font-weight:900;line-height:1;background:linear-gradient(180deg,#fff,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:10px}
+.course .cst{margin-top:14px;font-size:14px}
+.gate{max-width:520px;margin:0 auto 34px;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
+.gate input{padding:13px 16px;border-radius:999px;border:1px solid var(--line-strong);background:rgba(255,255,255,.05);color:var(--ink);font:inherit}
+.gate p{grid-column:1/-1;text-align:center;font-size:14px;min-height:20px}
+.faq{max-width:780px;margin:0 auto;display:grid;gap:10px}
+.faq details{border-radius:var(--radius);background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(12px);transition:border-color .3s,background .3s}
+.faq details[open]{border-color:rgba(var(--acrgb),.5);background:var(--glass-2)}
+.faq summary{cursor:pointer;list-style:none;padding:18px 22px;font-weight:700;font-size:16px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;font-weight:400;color:var(--accent);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 22px 20px;color:var(--muted);line-height:1.65;font-size:15.5px}
+#wafab,#totop{position:fixed;right:18px;z-index:35;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;border:0;cursor:pointer;transition:transform .2s,opacity .3s}
+#wafab{bottom:18px;background:#25d366;color:#fff;box-shadow:0 10px 28px -8px rgba(37,211,102,.7)}
+#wafab:hover,#totop:hover{transform:translateY(-3px) scale(1.05)}
+#totop{bottom:82px;width:44px;height:44px;background:rgba(10,16,34,.9);color:var(--accent);border:1px solid rgba(var(--acrgb),.4);font-size:20px;opacity:0;pointer-events:none}
+body[data-pg="p-opportunites"]{--accent:#a8c0d6;--accent-2:#6f8fae;--acrgb:168,192,214;--ac2rgb:111,143,174;--ar:168,192,214}
+.opp{display:flex;flex-direction:column;gap:10px}.opp h3{font-size:18px}.opp p{font-size:14.5px;line-height:1.6}.opp .btn{align-self:flex-start;margin-top:auto;padding:9px 16px;font-size:13.5px}
+.opp-note{max-width:760px;margin:26px auto 0;text-align:center;font-size:14px;color:var(--muted);line-height:1.6}
+.opp-links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.tag.st-open{background:#5df0a8;color:#032018}.tag.st-closed{background:#6b7796;color:#fff}.tag.st-watch{background:#ffc857;color:#2a1a00}
+@media(max-width:1250px){.nav-links{gap:16px;font-size:13.5px}}
+.game{max-width:420px;margin:0 auto;display:grid;gap:12px;justify-items:center}
+.game canvas{width:100%;height:auto;aspect-ratio:3/4;border-radius:var(--radius-lg);border:1px solid var(--line-strong);background:rgba(4,6,15,.82);touch-action:none;box-shadow:var(--shadow)}
+.gbar{display:flex;justify-content:space-between;width:100%;font-weight:700;font-size:14px;color:var(--accent)}
+.quiz{max-width:640px;margin:0 auto;padding:clamp(22px,4vw,34px);border-radius:var(--radius-lg);background:var(--glass-2);border:1px solid var(--line-strong);backdrop-filter:blur(14px)}
+.qtop{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13.5px;font-weight:700;color:var(--accent);margin-bottom:16px}
+.quiz h3{font-size:clamp(18px,2.6vw,22px);line-height:1.4;margin-bottom:16px}
+.qo{display:grid;gap:10px}
+.qo button{text-align:left;padding:14px 18px;border-radius:14px;border:1px solid var(--line-strong);background:rgba(255,255,255,.04);color:var(--ink);font:inherit;font-size:15.5px;cursor:pointer;transition:background .2s,border-color .2s,transform .15s}
+.qo button:not(:disabled):hover{background:rgba(var(--acrgb),.12);border-color:var(--accent);transform:translateX(3px)}
+.qo button:disabled{cursor:default;opacity:.85}
+.qo button.ok{border-color:#5df0a8;background:rgba(93,240,168,.16)}
+.qo button.bad{border-color:#ff6b8a;background:rgba(255,107,138,.14)}
+#qe{margin-top:16px;font-size:14.5px;line-height:1.6;color:var(--muted)}
 @media(max-width:980px){.feature-grid{grid-template-columns:repeat(2,1fr)}.showcase-grid{grid-template-columns:1fr;text-align:center}.stats{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:720px){.nav-links{display:none}.nav{padding:18px 20px}.section{padding:clamp(64px,16vw,110px) 20px}}
 @media(max-width:560px){.feature-grid{grid-template-columns:1fr}.dash-row{grid-template-columns:90px 1fr}.hero-actions .btn{flex:1;justify-content:center}.footer{flex-direction:column}}
@@ -400,6 +439,130 @@ body[data-pg="p-rejoindre"]{--accent:#ff6b57;--accent-2:#d9432e;--acrgb:255,107,
   </div>
 </section>
 
+<section class="section" id="faq" style="padding-top:0">
+  <div class="section-head">
+    <span class="eyebrow" data-reveal>FAQ</span>
+    <h2 data-reveal style="--rd:80ms">Questions fréquentes</h2>
+    <p data-reveal style="--rd:160ms">Tout ce qu’il faut savoir avant de postuler.</p>
+  </div>
+  <div class="faq" data-reveal>
+    <details><summary>Qui peut rejoindre CODRIX ?</summary><p>Tout étudiant d’Abomey-Calavi, quelle que soit son université ou sa filière, dès qu’il est motivé et disponible.</p></details>
+    <details><summary>Faut-il savoir coder ou connaître la robotique ?</summary><p>Non. Les séances partent des bases, et chaque membre progresse avec sa team.</p></details>
+    <details><summary>Quand et où ont lieu les séances ?</summary><p>Un samedi sur deux, de 8 h à 13 h, en alternant robotique et développement web. La salle est confirmée avant chaque séance.</p></details>
+    <details><summary>Je ne peux pas me déplacer, est-ce possible ?</summary><p>Oui : l’espace externe permet de suivre les cours en ligne. L’adhésion externe coûte 2 000 FCFA.</p></details>
+    <details><summary>Comment postuler ?</summary><p>Remplis le questionnaire d’adhésion ci-dessus : ton résultat s’affiche tout de suite et ta candidature part au bureau sur WhatsApp.</p></details>
+    <details><summary>Quel engagement est demandé ?</summary><p>Être présent et ponctuel, participer au travail de ta team et respecter le règlement du club.</p></details>
+  </div>
+</section>
+
+<section class="section" id="externes" style="padding-top:0">
+  <div class="section-head">
+    <span class="eyebrow" data-reveal>Espace externe</span>
+    <h2 data-reveal style="--rd:80ms">CODRIX, même à distance</h2>
+    <p data-reveal style="--rd:160ms">Tu ne peux pas te déplacer ? Rejoins le club à distance et suis les cours en ligne du club.</p>
+  </div>
+  <div class="three">
+    <div class="card" data-reveal><div class="price">2 000 FCFA</div><p>pour intégrer le club en tant qu’étudiant externe.</p></div>
+    <div class="card" data-reveal style="--rd:90ms"><h3>Ce que tu obtiens</h3><p>Accès à l’espace de cours en ligne du club.</p><p>Les nouveaux cours, ajoutés au fur et à mesure.</p><p>Le statut de membre externe de CODRIX.</p></div>
+    <div class="card" data-reveal style="--rd:180ms"><h3>Comment ça marche</h3><p>1. Remplis le formulaire d’inscription externe.</p><p>2. Le bureau valide ton profil et t’indique comment payer 2 000 FCFA.</p><p>3. Tu reçois ton code d’accès aux cours.</p></div>
+  </div>
+</section>
+
+<section class="section" id="cours" style="padding-top:0">
+  <div class="section-head">
+    <span class="eyebrow" data-reveal>Espace cours</span>
+    <h2 data-reveal style="--rd:80ms">Les cours du club, au même endroit</h2>
+    <p data-reveal style="--rd:160ms">Les cours seront ajoutés ici au fur et à mesure. L’accès est réservé aux membres externes, après paiement.</p>
+  </div>
+  <div class="gate" data-reveal><input id="gCode" type="text" placeholder="Ton code d’accès" autocomplete="off"><button class="btn btn-primary" id="gBtn" type="button">Débloquer</button><p id="gMsg"></p></div>
+  <div class="three">
+    <div class="card course" data-lk="" data-reveal><span class="tag">Robotique</span><h3>Initiation à l’électronique et à Arduino</h3><p class="cst">Bientôt disponible</p></div>
+    <div class="card course" data-lk="" data-reveal style="--rd:90ms"><span class="tag">Développement web</span><h3>Bases HTML et CSS</h3><p class="cst">Bientôt disponible</p></div>
+    <div class="card course" data-lk="" data-reveal style="--rd:180ms"><span class="tag">Robotique</span><h3>Capteurs, LED et breadboards</h3><p class="cst">Bientôt disponible</p></div>
+    <div class="card course" data-lk="" data-reveal><span class="tag">Développement web</span><h3>JavaScript et projets de sites</h3><p class="cst">Bientôt disponible</p></div>
+    <div class="card course" data-lk="" data-reveal style="--rd:90ms"><span class="tag">Robotique</span><h3>Projet de robot en équipe</h3><p class="cst">Bientôt disponible</p></div>
+    <div class="card course" data-lk="" data-reveal style="--rd:180ms"><span class="tag">Développement web</span><h3>Réalisation et présentation des projets</h3><p class="cst">Bientôt disponible</p></div>
+  </div>
+</section>
+
+<section class="section" id="ext-form" style="padding-top:0">
+  <div class="section-head">
+    <span class="eyebrow" data-reveal>Inscription externe</span>
+    <h2 data-reveal style="--rd:80ms">Rejoins CODRIX à distance</h2>
+    <p data-reveal style="--rd:160ms">2 000 FCFA pour intégrer le club. Le bureau valide ta candidature, puis t’indique comment payer.</p>
+  </div>
+  <div class="adh" data-reveal>
+    <label>Nom et prénom<input id="exN" type="text"></label>
+    <label>Ton numéro WhatsApp<input id="exW" type="tel"></label>
+    <label>Ville et pays<input id="exV" type="text"></label>
+    <label>Ton établissement<input id="exU" type="text"></label>
+    <label>Domaine souhaité<select id="exD"><option>Robotique</option><option>Développement web</option><option>Les deux</option></select></label>
+    <label>Pourquoi veux-tu suivre CODRIX à distance ?<textarea id="exM"></textarea></label>
+    <label style="display:flex;gap:10px;align-items:flex-start"><input id="exC" type="checkbox" style="width:auto;margin-top:3px"><span>Je comprends que l’adhésion externe coûte 2 000 FCFA, à payer après validation de ma candidature.</span></label>
+    <p id="exMsg" style="font-size:14px;color:#ff6b8a;min-height:18px"></p>
+    <button class="btn btn-primary" id="exBtn" type="button" style="justify-content:center">Envoyer ma candidature externe</button>
+  </div>
+</section>
+
+<section class="section" id="abonne" style="padding-top:0">
+  <div class="section-head">
+    <span class="eyebrow" data-reveal>Abonnement</span>
+    <h2 data-reveal style="--rd:80ms">Abonne-toi à CODRIX</h2>
+    <p data-reveal style="--rd:160ms">Reçois les séances, les événements, les bourses et les opportunités pour les étudiants.</p>
+  </div>
+  <div class="adh" data-reveal>
+    <label>Ton e-mail<input id="sbE" type="email" placeholder="exemple@gmail.com"></label>
+    <label>Ton prénom (facultatif)<input id="sbN" type="text"></label>
+    <p id="sbMsg" style="font-size:14px;min-height:18px"></p>
+    <button class="btn btn-primary" id="sbBtn" type="button" style="justify-content:center">Je m’abonne</button>
+    <p style="font-size:12.5px;color:var(--muted-2)">Ton e-mail sert uniquement à t’envoyer les informations du club.</p>
+  </div>
+</section>
+
+<section class="section" id="bourses" style="padding-top:0">
+  <div class="section-head">
+    <span class="eyebrow" data-reveal>Opportunités</span>
+    <h2 data-reveal style="--rd:80ms">Bourses et opportunités au Bénin</h2>
+    <p data-reveal style="--rd:160ms">Les informations importantes pour les étudiants, avec la source de chacune. Mis à jour le 1er décembre 2026.</p>
+    <div style="margin-top:20px" data-reveal><a class="btn btn-primary" href="#abonne">S’abonner aux alertes</a></div>
+  </div>
+  <div class="three" id="oppList"></div>
+  <p class="opp-note" data-reveal>Ces informations viennent de communiqués officiels et de sites d’actualité. Vérifie toujours les dates, les conditions et le dépôt du dossier sur le site officiel avant de postuler.</p>
+  <div class="opp-links" data-reveal>
+    <a class="btn btn-outline" href="https://bourses.enseignementsuperieur.gouv.bj/" target="_blank" rel="noopener">Site officiel des bourses (DBAU)</a>
+    <a class="btn btn-outline" href="https://scholarshipsforafricans.com/fr/depuis-benin" target="_blank" rel="noopener">Bourses pour le Bénin</a>
+    <a class="btn btn-outline" href="https://greatyop.com/destination/benin-fr/" target="_blank" rel="noopener">Opportunités au Bénin</a>
+  </div>
+</section>
+
+<section class="section" id="quiz" style="padding-top:0">
+  <div class="section-head">
+    <span class="eyebrow" data-reveal>Quiz du jour</span>
+    <h2 data-reveal style="--rd:80ms">Une question tech par jour</h2>
+    <p data-reveal style="--rd:160ms">Réponds chaque jour et garde ta série active.</p>
+  </div>
+  <div class="quiz" data-reveal>
+    <div class="qtop"><span id="qs">Série : 0 jour</span><span id="qt">Bonnes réponses : 0</span></div>
+    <h3 id="qq"></h3>
+    <div class="qo" id="qo"></div>
+    <p id="qe"></p>
+  </div>
+</section>
+
+<section class="section" id="jeu" style="padding-top:0">
+  <div class="section-head">
+    <span class="eyebrow" data-reveal>Pause jeu</span>
+    <h2 data-reveal style="--rd:80ms">Attrape les bits</h2>
+    <p data-reveal style="--rd:160ms">Déplace le robot, attrape les 0 et les 1, évite les bugs rouges. Bats ton record !</p>
+  </div>
+  <div class="game" data-reveal>
+    <canvas id="gc" width="480" height="640" aria-label="Jeu Attrape les bits"></canvas>
+    <div class="gbar"><span id="gs">Score : 0</span><span id="gl">♥♥♥</span><span id="gh">Record : 0</span></div>
+    <button class="btn btn-primary" id="gbtn" type="button">Jouer</button>
+    <a class="btn btn-outline" id="gsh" target="_blank" rel="noopener" style="display:none">Défier un ami sur WhatsApp</a>
+  </div>
+</section>
+
 <section class="section" id="cta">
   <div class="cta-card">
     <span class="eyebrow" data-reveal style="--rd:60ms">Prêt à nous rejoindre ?</span>
@@ -539,6 +702,9 @@ const VS=`varying vec3 vP;varying vec3 vN;varying vec3 vV;void main(){vP=positio
 const HD=glsl+`varying vec3 vP;varying vec3 vN;varying vec3 vV;float F(vec3 p){float a=.5,s=0.;for(int i=0;i<${MOB?3:4};i++){s+=a*snoise(p);p*=2.03;a*=.5;}return s;}
 vec3 lit(vec3 c,float k){vec3 N=normalize(vN);vec3 L=normalize(${LD});float d=max(dot(N,L),0.);float r=pow(1.-max(dot(N,normalize(vV)),0.),3.);return c*(d*1.3+k)+c*r*.25*d;}`;
 const FR={
+mer:`void main(){vec3 n=normalize(vP);float f=F(n*3.),g=F(n*9.);vec3 c=mix(vec3(.35,.33,.31),vec3(.62,.59,.56),smoothstep(-.4,.5,f));c*=1.-.35*smoothstep(.2,.55,abs(g));float cr=smoothstep(.55,.62,snoise(n*7.)*.5+.5);c=mix(c,c*1.35,cr*.4);gl_FragColor=vec4(lit(c,.02),1.);}`,
+nep:`void main(){vec3 n=normalize(vP);float b=sin(n.y*12.+F(n*2.)*.8)*.5+.5;vec3 c=mix(vec3(.08,.2,.7),vec3(.2,.42,.95),b*.6)+F(n*4.)*.05;vec2 q=vec2(atan(n.x,n.z)-1.2,n.y+.25);c=mix(c,vec3(.03,.08,.35),smoothstep(.35,.1,length(vec2(q.x*.8,q.y*2.2)))*.8);c+=vec3(.9,.95,1.)*smoothstep(.62,.8,F(n*vec3(3.,10.,3.)+3.))*.25;gl_FragColor=vec4(lit(c,.1),1.);}`,
+
 mars:`void main(){vec3 n=normalize(vP);float f=F(n*2.2),g=F(n*6.);vec3 c=mix(vec3(.42,.17,.09),vec3(.78,.42,.2),smoothstep(-.3,.5,f));c=mix(c,vec3(.2,.09,.06),smoothstep(.1,.5,g)*.6);c=mix(c,vec3(.95),smoothstep(.86,.93,abs(n.y)+f*.04));gl_FragColor=vec4(lit(c,.03),1.);}`,
 jup:`void main(){vec3 n=normalize(vP);float w=F(n*vec3(1.5,4.,1.5))*.25;float b=sin((n.y+w)*16.)*.5+.5,b2=sin((n.y+w*1.5)*34.+1.)*.5+.5;vec3 c=mix(vec3(.86,.72,.55),vec3(.6,.36,.2),b);c=mix(c,vec3(.93,.86,.74),b2*.35)+F(n*8.)*.06;vec2 q=vec2(atan(n.x,n.z)-.8,n.y+.28);float sp=smoothstep(.42,.1,length(vec2(q.x*.9,q.y*2.4)));c=mix(c,vec3(.72,.25,.14),sp*.9);gl_FragColor=vec4(lit(c,.04),1.);}`,
 ven:`void main(){vec3 n=normalize(vP);vec3 q=n*2.;q+=F(q*1.5+vec3(0.,0.,3.))*.9;float f=F(q);vec3 c=mix(vec3(.82,.6,.28),vec3(.98,.9,.62),smoothstep(-.4,.6,f));gl_FragColor=vec4(lit(c,.22),1.);}`,
@@ -546,8 +712,9 @@ ura:`void main(){vec3 n=normalize(vP);float b=sin(n.y*10.+F(n*2.)*.6)*.5+.5;vec3
 sat:`void main(){vec3 n=normalize(vP);float w=F(n*vec3(1.2,3.,1.2))*.12;float b=sin((n.y+w)*22.)*.5+.5;vec3 c=mix(vec3(.92,.82,.6),vec3(.72,.58,.38),b*.8)+F(n*6.)*.03;gl_FragColor=vec4(lit(c,.08),1.);}`};
 const ring=new THREE.Mesh(new THREE.RingGeometry(2.55,4.3,128,1),new THREE.ShaderMaterial({transparent:true,depthWrite:false,side:THREE.DoubleSide,vertexShader:`varying vec3 vP;void main(){vP=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,fragmentShader:`varying vec3 vP;void main(){float t=(length(vP.xy)-2.55)/1.75;float a=smoothstep(0.,.04,t)*(1.-smoothstep(.96,1.,t));a*=.3+.7*(sin(t*80.)*.5+.5)*(.6+.4*sin(t*23.));a*=1.-.85*smoothstep(.04,0.,abs(t-.62));vec3 c=mix(vec3(.9,.8,.6),vec3(.7,.6,.45),sin(t*40.)*.5+.5);gl_FragColor=vec4(c,a*.9);}`}));
 ring.rotation.x=Math.PI/2;ring.visible=false;planet.add(ring);
+FR.nep=`void main(){vec3 n=normalize(vP);float b=sin(n.y*14.+F(n*2.)*.7)*.5+.5;vec3 c=mix(vec3(.1,.22,.7),vec3(.25,.45,.95),b*.6)+F(n*6.)*.04;float sp=smoothstep(.2,.05,length(vec2(atan(n.x,n.z)-.5,(n.y+.3)*2.)));c=mix(c,vec3(.04,.09,.35),sp*.7);gl_FragColor=vec4(lit(c,.1),1.);}`;
 const mats={earth:earth.material};
-const PL={'p-accueil':['earth',.37,1],'p-programme':['jup',.1,1],'p-equipe':['ven',.05,1],'p-galerie':['ura',1.65,.95],'p-partenaires':['sat',.45,.72],'p-rejoindre':['mars',.42,.8]};
+const PL={'p-opportunites':['mer',.03,.78],'p-externes':['nep',.5,.95],'p-accueil':['earth',.37,1],'p-programme':['jup',.1,1],'p-equipe':['ven',.05,1],'p-galerie':['ura',1.65,.95],'p-partenaires':['sat',.45,.72],'p-rejoindre':['mars',.42,.8]};
 window.__setPlanet=function(k){const d=PL[k]||PL['p-accueil'];if(!mats[d[0]])mats[d[0]]=new THREE.ShaderMaterial({vertexShader:VS,fragmentShader:HD+FR[d[0]]});earth.material=mats[d[0]];tilt=d[1];psc=d[2];const ea=d[0]==='earth';cloudMats.forEach(function(c,i){c.visible=ea&&!(MOB&&i===1)});ring.visible=d[0]==='sat'};
 window.__setPlanet(window.__pg||'p-accueil');
 const comp=new EffectComposer(R);comp.addPass(new RenderPass(scene,cam));comp.addPass(new UnrealBloomPass(new THREE.Vector2(innerWidth,innerHeight),.1,.35,.7));
@@ -623,10 +790,10 @@ var t='Bonjour CODRIX, je souhaite rejoindre le club.\nNom : '+g('adhN')+'\nFili
 var a=document.createElement('a');a.href='https://wa.me/2290147778051?text='+encodeURIComponent(t);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()})})();
 </script>
 <script>
-(function(){var P={'p-accueil':['.hero','#features','#pourquoi','#cta'],'p-programme':['#solutions','#seances','#projets'],'p-equipe':['#bureau','#teams'],'p-galerie':['#galerie','#evenements','#actus'],'p-partenaires':['#partenaires'],'p-rejoindre':['#adhesion']},
+(function(){var P={'p-accueil':['.hero','#features','#pourquoi','#abonne','#quiz','#jeu','#cta'],'p-programme':['#solutions','#seances','#projets'],'p-equipe':['#bureau','#teams'],'p-galerie':['#galerie','#evenements','#actus'],'p-partenaires':['#partenaires'],'p-rejoindre':['#adhesion','#faq'],'p-externes':['#externes','#cours','#ext-form'],'p-opportunites':['#bourses']},
 page=document.querySelector('.page'),nav=document.querySelector('.nav'),tn=document.createElement('div'),cur=null;
 tn.id='topnav';document.body.insertBefore(tn,page);tn.appendChild(nav);
-var nl=nav.querySelector('.nav-links');nl.innerHTML='<a href="#p-accueil">Accueil</a><a href="#p-programme">Programme</a><a href="#p-equipe">Équipe</a><a href="#p-galerie">Galerie</a><a href="#p-partenaires">Partenaires</a><a href="#p-rejoindre">Contact</a>';
+var nl=nav.querySelector('.nav-links');nl.innerHTML='<a href="#p-accueil">Accueil</a><a href="#p-programme">Programme</a><a href="#p-equipe">Équipe</a><a href="#p-galerie">Galerie</a><a href="#p-partenaires">Partenaires</a><a href="#p-externes">Externes</a><a href="#p-opportunites">Opportunités</a><a href="#p-rejoindre">Contact</a>';
 var ft=document.querySelector('.footer'),cp=document.getElementById('copy'),fo=document.createElement('div');fo.className='section';fo.id='foot';fo.style.paddingTop='0';fo.appendChild(ft);fo.appendChild(cp);page.appendChild(fo);
 document.querySelectorAll('a[href="#cta"]').forEach(function(a){var t=a.textContent.trim();if(t.indexOf('Rejoindre')===0)a.setAttribute('href','#adhesion');else if(t==='Devenir partenaire'||t==='Sponsoring'||t==='Mentorat'||t==='Matériel')a.setAttribute('href','#partenaires')});
 var right=nav.lastElementChild,rj=right.querySelector('a.btn');if(rj)rj.setAttribute('href','#p-rejoindre');
@@ -634,15 +801,15 @@ var mb=document.createElement('button');mb.id='menuBtn';mb.type='button';mb.clas
 var all=[];Object.keys(P).forEach(function(k){P[k].forEach(function(s){var e=document.querySelector(s);if(e)all.push([e,k])})});
 function pageOf(id){for(var k in P)if(P[k].indexOf('#'+id)>-1)return k;return null}
 function route(){var h=location.hash.slice(1),k=P[h]?h:pageOf(h),p=null;if(!k)k='p-accueil';else if(!P[h])p=h;
-if(k!==cur){cur=k;all.forEach(function(x){x[0].style.display=x[1]===k?'':'none'});document.body.classList.toggle('home',k==='p-accueil');document.body.setAttribute('data-pg',k);window.__pg=k;window.__acc=(getComputedStyle(document.body).getPropertyValue('--accent')||'').trim()||'#5df0a8';if(window.__setPlanet)window.__setPlanet(k);var plb=document.getElementById('plabel');if(plb)plb.textContent='Planète · '+NAMES[k];if(cur&&window.__pgx!==undefined||true){page.classList.remove('pgin');void page.offsetWidth;page.classList.add('pgin');setTimeout(function(){page.classList.remove('pgin')},900)}window.__pgx=({'p-accueil':0,'p-programme':-1.1,'p-equipe':1.1,'p-galerie':-.7,'p-partenaires':.8,'p-rejoindre':-1.3})[k]||0;window.__rk=(window.__rk||0)+1.4;nl.querySelectorAll('a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+k)});var L=window.__lenis;if(L&&L.scrollTo)L.scrollTo(0,{immediate:true});else window.scrollTo(0,0)}
+if(k!==cur){cur=k;all.forEach(function(x){x[0].style.display=x[1]===k?'':'none'});document.body.classList.toggle('home',k==='p-accueil');document.body.setAttribute('data-pg',k);document.title=({'p-accueil':'CODRIX — Club informatique et de robotique','p-programme':'Programme et séances · CODRIX','p-equipe':'Équipe et teams · CODRIX','p-galerie':'Galerie et actualités · CODRIX','p-partenaires':'Partenaires · CODRIX','p-externes':'Espace externe · CODRIX','p-rejoindre':'Rejoindre le club · CODRIX'})[k]||document.title;window.__pg=k;window.__acc=(getComputedStyle(document.body).getPropertyValue('--accent')||'').trim()||'#5df0a8';if(window.__setPlanet)window.__setPlanet(k);var plb=document.getElementById('plabel');if(plb)plb.textContent='Planète · '+NAMES[k];if(cur&&window.__pgx!==undefined||true){page.classList.remove('pgin');void page.offsetWidth;page.classList.add('pgin');setTimeout(function(){page.classList.remove('pgin')},900)}window.__pgx=({'p-accueil':0,'p-programme':-1.1,'p-equipe':1.1,'p-galerie':-.7,'p-partenaires':.8,'p-rejoindre':-1.3})[k]||0;window.__rk=(window.__rk||0)+1.4;nl.querySelectorAll('a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+k)});var L=window.__lenis;if(L&&L.scrollTo)L.scrollTo(0,{immediate:true});else window.scrollTo(0,0)}
 if(p)setTimeout(function(){var e=document.getElementById(p);if(e)window.scrollTo({top:e.getBoundingClientRect().top+(window.pageYOffset||0)-84,behavior:'smooth'})},120)}
 window.__goto=function(id){var k=pageOf(id);if(!k||k===cur)return false;location.hash='#'+id;return true};
-var NAMES={'p-accueil':'Terre','p-programme':'Jupiter','p-equipe':'V\u00e9nus','p-galerie':'Uranus','p-partenaires':'Saturne','p-rejoindre':'Mars'};
+var NAMES={'p-opportunites':'Mercure','p-externes':'Neptune','p-accueil':'Terre','p-programme':'Jupiter','p-equipe':'V\u00e9nus','p-galerie':'Uranus','p-partenaires':'Saturne','p-rejoindre':'Mars'};
 var plb0=document.createElement('div');plb0.id='plabel';document.body.appendChild(plb0);
 var ht=document.querySelector('.hero-title');if(ht){var pl=document.createElement('div');pl.className='pill';pl.setAttribute('data-reveal','');pl.textContent='Ouvert aux \u00e9tudiants de toutes les universit\u00e9s d\u2019Abomey-Calavi';ht.parentNode.insertBefore(pl,ht)}
 addEventListener('hashchange',route);route();
 })();
-(function(){var D={"CODRIX, le club informatique et de robotique né à l’Institut Universitaire MathFinEco et ouvert à tous les étudiants d’Abomey-Calavi. Développement web, Arduino et projets réels.":"CODRIX, the computer science and robotics club born at the Institut Universitaire MathFinEco and open to all students in Abomey-Calavi. Web development, Arduino and real projects.","Le club informatique et de robotique né à l’Institut Universitaire MathFinEco, ouvert à tous les étudiants d’Abomey-Calavi.":"The computer science and robotics club born at the Institut Universitaire MathFinEco, open to all students in Abomey-Calavi.","Ouvert aux étudiants de toutes les universités d’Abomey-Calavi":"Open to students from all universities in Abomey-Calavi","Ton université ou établissement":"Your university or school","Accueil":"Home","Équipe":"Team","Domaines":"Fields","Programme":"Program","Le bureau":"The board","Teams":"Teams","Galerie":"Gallery","Partenaires":"Partners","Rejoindre":"Join",
+(function(){var D={"Quiz du jour":"Daily quiz","Une question tech par jour":"One tech question a day","Réponds chaque jour et garde ta série active.":"Answer every day and keep your streak alive.","Pause jeu":"Game break","Attrape les bits":"Catch the bits","Déplace le robot, attrape les 0 et les 1, évite les bugs rouges. Bats ton record !":"Move the robot, catch the 0s and 1s, avoid the red bugs. Beat your record!","Jouer":"Play","Défier un ami sur WhatsApp":"Challenge a friend on WhatsApp","Opportunités":"Opportunities","Abonne-toi à CODRIX":"Subscribe to CODRIX","Je m’abonne":"Subscribe","Abonnement":"Subscription","Bourses et opportunités au Bénin":"Scholarships and opportunities in Benin","Externes":"Remote","Espace externe":"Remote space","CODRIX, même à distance":"CODRIX, even from afar","Tu ne peux pas te déplacer ? Rejoins le club à distance et suis les cours en ligne du club.":"Can’t travel? Join the club remotely and follow the club’s online courses.","2 000 FCFA":"2,000 FCFA","pour intégrer le club en tant qu’étudiant externe.":"to join the club as a remote student.","Ce que tu obtiens":"What you get","Accès à l’espace de cours en ligne du club.":"Access to the club’s online course space.","Les nouveaux cours, ajoutés au fur et à mesure.":"New courses, added as they come.","Le statut de membre externe de CODRIX.":"Remote member status at CODRIX.","Comment ça marche":"How it works","1. Remplis le formulaire d’inscription externe.":"1. Fill in the remote registration form.","2. Le bureau valide ton profil et t’indique comment payer 2 000 FCFA.":"2. The board validates your profile and tells you how to pay 2,000 FCFA.","3. Tu reçois ton code d’accès aux cours.":"3. You receive your course access code.","Espace cours":"Course space","Les cours du club, au même endroit":"The club’s courses, in one place","Les cours seront ajoutés ici au fur et à mesure. L’accès est réservé aux membres externes, après paiement.":"Courses will be added here as they come. Access is reserved for remote members, after payment.","Initiation à l’électronique et à Arduino":"Intro to electronics and Arduino","Bases HTML et CSS":"HTML and CSS basics","Capteurs, LED et breadboards":"Sensors, LEDs and breadboards","JavaScript et projets de sites":"JavaScript and website projects","Projet de robot en équipe":"Team robot project","Réalisation et présentation des projets":"Building and presenting projects","Bientôt disponible":"Coming soon","Débloquer":"Unlock","Inscription externe":"Remote registration","Rejoins CODRIX à distance":"Join CODRIX remotely","2 000 FCFA pour intégrer le club. Le bureau valide ta candidature, puis t’indique comment payer.":"2,000 FCFA to join the club. The board validates your application, then tells you how to pay.","Ville et pays":"City and country","Ton établissement":"Your school","Pourquoi veux-tu suivre CODRIX à distance ?":"Why do you want to follow CODRIX remotely?","Je comprends que l’adhésion externe coûte 2 000 FCFA, à payer après validation de ma candidature.":"I understand that remote membership costs 2,000 FCFA, payable after my application is approved.","Envoyer ma candidature externe":"Send my remote application","Questions fréquentes":"Frequently asked questions","Tout ce qu’il faut savoir avant de postuler.":"Everything to know before applying.","Qui peut rejoindre CODRIX ?":"Who can join CODRIX?","Tout étudiant d’Abomey-Calavi, quelle que soit son université ou sa filière, dès qu’il est motivé et disponible.":"Any student in Abomey-Calavi, whatever their university or field, as long as they are motivated and available.","Faut-il savoir coder ou connaître la robotique ?":"Do I need to know how to code or know robotics?","Non. Les séances partent des bases, et chaque membre progresse avec sa team.":"No. Sessions start from the basics, and every member progresses with their team.","Quand et où ont lieu les séances ?":"When and where are the sessions?","Un samedi sur deux, de 8 h à 13 h, en alternant robotique et développement web. La salle est confirmée avant chaque séance.":"Every other Saturday, 8 am to 1 pm, alternating robotics and web development. The room is confirmed before each session.","Comment postuler ?":"How do I apply?","Remplis le questionnaire d’adhésion ci-dessus : ton résultat s’affiche tout de suite et ta candidature part au bureau sur WhatsApp.":"Fill in the membership questionnaire above: your result shows right away and your application goes to the board on WhatsApp.","Quel engagement est demandé ?":"What commitment is expected?","Être présent et ponctuel, participer au travail de ta team et respecter le règlement du club.":"Be present and on time, take part in your team’s work and follow the club rules.","Je ne peux pas me déplacer, est-ce possible ?":"I can’t travel. Is it possible?","Oui : l’espace externe permet de suivre les cours en ligne. L’adhésion externe coûte 2 000 FCFA.":"Yes: the remote space lets you follow the courses online. Remote membership costs 2,000 FCFA.","CODRIX, le club informatique et de robotique né à l’Institut Universitaire MathFinEco et ouvert à tous les étudiants d’Abomey-Calavi. Développement web, Arduino et projets réels.":"CODRIX, the computer science and robotics club born at the Institut Universitaire MathFinEco and open to all students in Abomey-Calavi. Web development, Arduino and real projects.","Le club informatique et de robotique né à l’Institut Universitaire MathFinEco, ouvert à tous les étudiants d’Abomey-Calavi.":"The computer science and robotics club born at the Institut Universitaire MathFinEco, open to all students in Abomey-Calavi.","Ouvert aux étudiants de toutes les universités d’Abomey-Calavi":"Open to students from all universities in Abomey-Calavi","Ton université ou établissement":"Your university or school","Accueil":"Home","Équipe":"Team","Domaines":"Fields","Programme":"Program","Le bureau":"The board","Teams":"Teams","Galerie":"Gallery","Partenaires":"Partners","Rejoindre":"Join",
 "Apprendre, créer":"Learn, create","et":"and","ensemble":"together","innover":"innovate","coder":"code","bâtir":"build","inventer":"invent",
 "CODRIX, le club informatique et de robotique né à l’Institut Universitaire MathFinEco, ouvert à toutes les universités d’Abomey-Calavi. Développement web, Arduino et projets réels.":"CODRIX, the computer science and robotics club born at the Institut Universitaire MathFinEco, open to all universities in Abomey-Calavi. Web development, Arduino and real projects.",
 "Rejoindre le club":"Join the club","Devenir partenaire":"Become a partner","Nos domaines":"Our fields","Robotique":"Robotics","Électronique":"Electronics",
@@ -693,7 +860,7 @@ var ia=$('adhA').selectedIndex;if(ia===2){return show(R[0],R[1],'Disponibilité 
 var s=[25,12][ia]+[15,10,0][$('adhT').selectedIndex]+[5,7,10][$('adhX').selectedIndex]+[6,20,0][$('adhB').selectedIndex]+(m.length>=200?20:m.length>=100?10:0)+(p.length>=80?10:0);
 var L=function(i){var o=$(i);return o.options[o.selectedIndex].text};
 var t='Bonjour CODRIX, voici ma candidature.\nNom : '+n+'\nWhatsApp : '+w+'\nUniversité : '+$('adhU').value.trim()+'\nFilière et niveau : '+f+'\nDisponibilité : '+L('adhA')+'\nTravail perso/semaine : '+L('adhT')+'\nExpérience : '+L('adhX')+'\nFace à un blocage : '+L('adhB')+'\nMotivation : '+m+'\nProjet mené : '+p+'\nScore automatique : '+s+'/100';
-var link='<a class="btn btn-primary" style="margin-top:12px" target="_blank" rel="noopener" href="https://wa.me/2290147778051?text='+encodeURIComponent(t)+'">Envoyer ma candidature sur WhatsApp</a>';
+if(s>=45)setTimeout(function(){window.__adhSend(t,s)},0);var link='<a class="btn btn-primary" style="margin-top:12px" target="_blank" rel="noopener" href="https://wa.me/2290147778051?text='+encodeURIComponent(t)+'">Envoyer ma candidature sur WhatsApp</a>';
 if(s>=70)show(G[0],G[1],'Profil éligible ('+s+'/100)','Ton profil correspond à ce que le club recherche. Envoie ta candidature : le bureau te répondra pour la suite.<br>'+link);
 else if(s>=45)show(A[0],A[1],'Candidature à examiner ('+s+'/100)','Ton profil est intéressant, mais le bureau voudra en discuter avec toi. Envoie ta candidature, un court entretien est possible.<br>'+link);
 else show(R[0],R[1],'Pas retenu pour l’instant ('+s+'/100)','Le club demande de la régularité et de la motivation. Pour une prochaine candidature : détaille davantage ta motivation, raconte un projet mené à terme et prévois du temps de travail personnel chaque semaine.')};
@@ -721,6 +888,142 @@ var hs=document.querySelector('.hero-sub');
 if(hs&&!rm){var tm=document.createElement('div');tm.className='term';tm.innerHTML='<span class="pr">&gt;</span> <span id="tmT"></span><i class="cur"></i>';hs.insertAdjacentElement('afterend',tm);
 var cmds=['build_robot(CODRIX);','git commit -m premier-projet','while(true) learn();','digitalWrite(LED, HIGH);'],ci=0,pi=0,del=false,el=document.getElementById('tmT');
 (function ty(){var c=cmds[ci];if(!del){pi++;el.textContent=c.slice(0,pi);if(pi===c.length){del=true;setTimeout(ty,1400);return}setTimeout(ty,55)}else{pi--;el.textContent=c.slice(0,pi);if(pi===0){del=false;ci=(ci+1)%cmds.length;setTimeout(ty,300)}else setTimeout(ty,25)}})()}
+})();
+</script>
+<a id="wafab" href="https://wa.me/2290147778051" target="_blank" rel="noopener" aria-label="Écrire à CODRIX sur WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4Z"/></svg></a>
+<button id="totop" type="button" aria-label="Retour en haut">↑</button>
+<script>
+(function(){var HASH='11f0edea363023214f3b84cb7079a0f24d69ac8f5a94331eaa5346de57dfbf1a',en=function(){return window.__en};
+var b=document.getElementById('totop');function f(){var on=(window.pageYOffset||0)>600;b.style.opacity=on?'1':'0';b.style.pointerEvents=on?'auto':'none'}addEventListener('scroll',f,{passive:true});f();b.addEventListener('click',function(){var L=window.__lenis;if(L&&L.scrollTo)L.scrollTo(0);else window.scrollTo({top:0,behavior:'smooth'})});
+var g=document.getElementById('gBtn');if(g)g.addEventListener('click',function(){var c=document.getElementById('gCode').value.trim(),m=document.getElementById('gMsg');if(!c){m.style.color='#ff6b8a';m.textContent=en()?'Enter your access code.':'Entre ton code d’accès.';return}
+crypto.subtle.digest('SHA-256',new TextEncoder().encode(c)).then(function(x){var h=Array.from(new Uint8Array(x)).map(function(y){return ('0'+y.toString(16)).slice(-2)}).join('');
+if(h===HASH){m.style.color='#5df0a8';m.textContent=en()?'Access unlocked.':'Accès débloqué.';document.querySelectorAll('.course').forEach(function(cd){var l=cd.getAttribute('data-lk'),s=cd.querySelector('.cst');if(l)s.innerHTML='<a class="btn btn-primary" target="_blank" rel="noopener" href="'+l+'">'+(en()?'Open the course':'Ouvrir le cours')+'</a>'})}else{m.style.color='#ff6b8a';m.textContent=en()?'Wrong code. Ask the board for yours.':'Code incorrect. Demande le tien au bureau.'}}).catch(function(){m.textContent='Erreur.'})});
+var eb=document.getElementById('exBtn');if(eb)eb.addEventListener('click',function(){var v=function(i){return document.getElementById(i).value.trim()},ms=document.getElementById('exMsg');
+if(!v('exN')||!v('exW')||!v('exU')){ms.textContent=en()?'Fill in your name, WhatsApp and school.':'Renseigne ton nom, ton WhatsApp et ton établissement.';return}
+if(!document.getElementById('exC').checked){ms.textContent=en()?'Please accept the 2,000 FCFA fee to continue.':'Coche la case pour accepter les 2 000 FCFA d’adhésion.';return}
+ms.textContent='';var o=document.getElementById('exD');
+var t='Bonjour CODRIX, je souhaite rejoindre le club en tant qu’étudiant externe (2 000 FCFA).\nNom : '+v('exN')+'\nWhatsApp : '+v('exW')+'\nVille et pays : '+v('exV')+'\nÉtablissement : '+v('exU')+'\nDomaine : '+o.options[o.selectedIndex].text+'\nMotivation : '+v('exM');
+ms.style.color='#9fb4c7';ms.textContent=en()?'Sending…':'Envoi en cours…';
+window.__send('Inscription externe CODRIX',t).then(function(){ms.style.color='#5df0a8';ms.textContent=en()?'✔ Request sent to the board. Wait for their WhatsApp message.':'✔ Demande envoyée au bureau. Attends leur message WhatsApp.'}).catch(function(){ms.style.color='#ffc857';ms.innerHTML='Envoi automatique impossible ici. Envoie-la par <a href="'+window.__mailto('Inscription externe CODRIX',t)+'" style="color:inherit;text-decoration:underline">e-mail</a> ou <a href="https://wa.me/2290147778051?text='+encodeURIComponent(t)+'" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">WhatsApp</a>.'})});
+})();
+</script>
+<script>
+(function(){var MAIL='micheleboussari7@gmail.com';
+window.__send=function(subject,text){return fetch('https://formsubmit.co/ajax/'+MAIL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:subject,message:text,_template:'box',_captcha:'false'})}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){if(j&&(j.success===true||j.success==='true'))return true;throw 0})};
+window.__mailto=function(subject,text){return 'mailto:'+MAIL+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(text)};
+window.__adhSend=function(t,s){var b=document.getElementById('adhRes');if(!b)return;var d=document.createElement('div');d.style.cssText='margin-top:12px;font-size:14px';d.textContent=window.__en?'Sending to the board…':'Envoi au bureau par e-mail…';b.appendChild(d);
+window.__send('Candidature CODRIX ('+s+'/100)',t).then(function(){d.style.color='#5df0a8';d.textContent=window.__en?'✔ Application also sent to the board by e-mail.':'✔ Candidature aussi envoyée par e-mail au bureau.'}).catch(function(){d.innerHTML='Envoi automatique impossible ici. <a style="color:inherit;text-decoration:underline" href="'+window.__mailto('Candidature CODRIX ('+s+'/100)',t)+'">Envoyer par e-mail</a>'})};
+var sb=document.getElementById('sbBtn');if(sb)sb.addEventListener('click',function(){var m=document.getElementById('sbMsg'),e=document.getElementById('sbE').value.trim(),n=document.getElementById('sbN').value.trim();
+if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)){m.style.color='#ff6b8a';m.textContent='Entre une adresse e-mail valide.';return}
+m.style.color='#9fb4c7';m.textContent='Envoi…';var t='Nouvel abonné CODRIX\nE-mail : '+e+(n?'\nPrénom : '+n:'');
+window.__send('Nouvel abonné CODRIX',t).then(function(){m.style.color='#5df0a8';m.textContent='✔ Merci ! Tu es abonné(e) : le bureau te tiendra informé(e).'}).catch(function(){m.style.color='#ffc857';m.innerHTML='Envoi automatique impossible ici. <a href="'+window.__mailto('Nouvel abonné CODRIX',t)+'" style="color:inherit;text-decoration:underline">Envoyer par e-mail</a>.'})});
+var O=[['Allocations d’études universitaires 2026-2027','open','Ouvert','Bourses et secours pour les étudiants des universités publiques du Bénin. Demandes en ligne du 5 octobre 2026 au 5 février 2027, d’après un communiqué de la DBAU.','https://bourses.enseignementsuperieur.gouv.bj/'],
+['Bourses de l’Algérie (70)','watch','Bacheliers','70 bourses d’études supérieures pour les bacheliers béninois, année 2026-2027. Il faut maîtriser le français et ne pas déjà être boursier d’une université publique du Bénin. Liste des filières dans le communiqué de la DBAU.','https://bourses.enseignementsuperieur.gouv.bj/'],
+['Bourses de l’Égypte (Al-Azhar)','watch','Bacheliers','8 bourses offertes par l’Université Al-Azhar au Bénin pour l’année 2026-2027, annoncées par la DBAU.','https://bourses.enseignementsuperieur.gouv.bj/'],
+['Bourses de la Russie 2026-2027','watch','Bacheliers','Bourses d’études supérieures offertes par la Fédération de Russie dans le cadre de la coopération avec le Bénin. Conditions dans le communiqué de la DBAU.','https://bourses.enseignementsuperieur.gouv.bj/'],
+['Bourses du Maroc (80)','watch','À surveiller','80 bourses offertes aux étudiants béninois lors de la dernière campagne (2025-2026). Surveille les prochains communiqués.','https://bourses.enseignementsuperieur.gouv.bj/'],
+['Bourses du Japon (MEXT)','watch','À surveiller','L’Ambassade du Japon au Bénin ouvre chaque année des sélections pour les bourses du gouvernement japonais. Suis ses annonces.','https://www.bj.emb-japan.go.jp/'],
+['Mastercard Foundation à l’UAC','watch','À vérifier','Programme de bourses à l’Université d’Abomey-Calavi (licence, master, entrepreneuriat). Renseigne-toi auprès de l’université pour les dates.','https://scholarshipsforafricans.com/fr/depuis-benin'],
+['Mandela Washington Fellowship','closed','Clôturé','Programme pour jeunes leaders africains. La date limite de la dernière édition était le 13 octobre 2026. Surveille la prochaine.','https://scholarshipsforafricans.com/fr/depuis-benin']];
+var L=document.getElementById('oppList');if(L)L.innerHTML=O.map(function(o,i){return '<div class="card opp" data-reveal style="--rd:'+(i%3)*90+'ms"><span class="tag st-'+o[1]+'">'+o[2]+'</span><h3>'+o[0]+'</h3><p>'+o[3]+'</p><a class="btn btn-outline" href="'+o[4]+'" target="_blank" rel="noopener">Voir la source</a></div>'}).join('');
+if(L&&'IntersectionObserver' in window){var io2=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io2.unobserve(x.target)}})},{threshold:.12});L.querySelectorAll('[data-reveal]').forEach(function(e){io2.observe(e)})}else if(L){L.querySelectorAll('[data-reveal]').forEach(function(e){e.classList.add('in')})}
+})();
+</script>
+<script>
+(function(){var c=document.getElementById('gc');if(!c)return;
+var x=c.getContext('2d'),W=c.width,H=c.height,b=document.getElementById('gbtn'),sE=document.getElementById('gs'),lE=document.getElementById('gl'),hE=document.getElementById('gh'),sh=document.getElementById('gsh');
+function en(){return window.__en}
+var best=0;try{best=+localStorage.getItem('codrix-best')||0}catch(e){}
+var st='idle',px=W/2,it=[],sc=0,lv=3,fr=0,sp=2.2,vis=true,raf=0;
+function lab(){sE.textContent=(en()?'Score: ':'Score : ')+sc;lE.textContent='♥'.repeat(Math.max(lv,0))+'♡'.repeat(Math.max(3-lv,0));hE.textContent=(en()?'Best: ':'Record : ')+best}
+function col(){return window.__acc||'#5df0a8'}
+function bot(){var y=H-56,a=col();x.fillStyle=a;x.fillRect(px-44,y,88,34);x.fillStyle='#04060f';x.fillRect(px-26,y+9,14,12);x.fillRect(px+12,y+9,14,12);x.fillStyle=a;x.fillRect(px-3,y-14,6,14);x.beginPath();x.arc(px,y-16,5,0,6.3);x.fill();x.fillRect(px-36,y+34,16,8);x.fillRect(px+20,y+34,16,8)}
+function draw(){x.clearRect(0,0,W,H);x.fillStyle='rgba(4,6,15,.82)';x.fillRect(0,0,W,H);x.font='bold 26px ui-monospace,Menlo,monospace';x.textAlign='center';
+it.forEach(function(o){if(o.bug){x.fillStyle='#ff5d73';x.beginPath();x.arc(o.x,o.y,16,0,6.3);x.fill();x.strokeStyle='#ff5d73';x.lineWidth=3;for(var k=-1;k<=1;k+=2){x.beginPath();x.moveTo(o.x-14*k,o.y-6);x.lineTo(o.x-26*k,o.y-12);x.moveTo(o.x-14*k,o.y+6);x.lineTo(o.x-26*k,o.y+12);x.stroke()}}else{x.fillStyle=col();x.fillText(o.v,o.x,o.y+9)}});
+bot()}
+function over(){st='over';cancelAnimationFrame(raf);if(sc>best){best=sc;try{localStorage.setItem('codrix-best',best)}catch(e){}}lab();draw();x.fillStyle='rgba(4,6,15,.7)';x.fillRect(0,0,W,H);x.fillStyle='#fff';x.textAlign='center';x.font='bold 34px sans-serif';x.fillText(en()?'Game over':'Partie terminée',W/2,H/2-20);x.font='24px sans-serif';x.fillStyle=col();x.fillText((en()?'Score: ':'Score : ')+sc,W/2,H/2+22);b.textContent=en()?'Play again':'Rejouer';sh.style.display='inline-flex';sh.href='https://wa.me/?text='+encodeURIComponent((en()?'I scored ':'J’ai marqué ')+sc+(en()?' at CODRIX “Catch the bits”! Can you beat me?':' à « Attrape les bits » de CODRIX ! Tu peux me battre ?'))}
+function loop(){if(st!=='play')return;if(vis){fr++;var every=Math.max(18,46-Math.floor(sc/3));if(fr%every===0){it.push({x:30+Math.random()*(W-60),y:-20,bug:Math.random()<.22,v:Math.random()<.5?'0':'1',s:sp+Math.random()*1.2})}
+sp=2.2+Math.min(4,sc/25);
+for(var i=it.length-1;i>=0;i--){var o=it[i];o.y+=o.s;if(o.y>H-72&&o.y<H-22&&Math.abs(o.x-px)<52){if(o.bug){lv--}else{sc++}it.splice(i,1);lab();if(lv<=0){over();return}continue}if(o.y>H+30)it.splice(i,1)}
+draw()}raf=requestAnimationFrame(loop)}
+function start(){it=[];sc=0;lv=3;fr=0;sp=2.2;px=W/2;st='play';sh.style.display='none';b.textContent=en()?'Restart':'Recommencer';lab();cancelAnimationFrame(raf);loop()}
+b.addEventListener('click',start);
+function mv(e){var r=c.getBoundingClientRect();px=Math.max(44,Math.min(W-44,(e.clientX-r.left)*W/r.width));if(st!=='play')draw()}
+c.addEventListener('pointermove',mv);c.addEventListener('pointerdown',mv);
+addEventListener('keydown',function(e){if(st!=='play')return;if(e.key==='ArrowLeft'){px=Math.max(44,px-30);e.preventDefault()}if(e.key==='ArrowRight'){px=Math.min(W-44,px+30);e.preventDefault()}});
+if('IntersectionObserver' in window)new IntersectionObserver(function(ent){vis=ent[0].isIntersecting}).observe(c);
+lab();draw();
+})();
+</script>
+<script>
+(function(){var qq=document.getElementById('qq');if(!qq)return;
+var B=[['Que signifie HTML ?',['HyperText Markup Language','High Tech Modern Language','Home Tool Markup Language','HyperTransfer Meta Language'],0,'HTML est le langage qui structure le contenu d’une page web.'],
+['Quel langage sert à mettre en forme une page web (couleurs, mise en page) ?',['SQL','CSS','Bash','JSON'],1,'CSS décrit l’apparence : couleurs, tailles, positions.'],
+['Combien de broches numériques possède une carte Arduino Uno ?',['8','14','20','32'],1,'L’Arduino Uno a 14 broches numériques (0 à 13) et 6 entrées analogiques.'],
+['Que fait digitalWrite(13, HIGH) sur un Arduino ?',['Lit la broche 13','Éteint la broche 13','Met la broche 13 à l’état haut (5 V)','Efface le programme'],2,'Sur une Uno, la broche 13 est reliée à la LED intégrée : elle s’allume.'],
+['Dans quelle unité mesure-t-on une résistance électrique ?',['Volt','Ampère','Watt','Ohm'],3,'L’ohm (Ω). Le volt mesure la tension, l’ampère le courant, le watt la puissance.'],
+['Que mesure un capteur à ultrasons comme le HC-SR04 ?',['La température','La distance','La lumière','Le poids'],1,'Il envoie un son inaudible et mesure le temps de l’écho pour calculer la distance.'],
+['Que signifie LED ?',['Light Emitting Diode','Low Energy Display','Laser Electronic Device','Linear Energy Diode'],0,'LED = diode électroluminescente.'],
+['Combien vaut le nombre binaire 101 en décimal ?',['3','4','5','6'],2,'1×4 + 0×2 + 1×1 = 5.'],
+['Quelle balise HTML crée un lien ?',['<link>','<a>','<url>','<go>'],1,'La balise <a>, avec l’attribut href.'],
+['En JavaScript, quel mot déclare une variable modifiable ?',['let','int','dim','def'],0,'let (ou var, plus ancien). const sert aux valeurs qui ne changent pas.'],
+['Que signifie IoT ?',['Input of Technology','Internet of Things','Integrated Online Tool','Internal Operating Time'],1,'IoT = Internet des objets : des objets connectés qui échangent des données.'],
+['Quel outil permet de monter un circuit sans soudure ?',['Une breadboard','Un oscilloscope','Un fer à souder','Un multimètre'],0,'La breadboard (platine d’essai) permet de brancher des composants sans souder.'],
+['À quoi sert un servomoteur ?',['À tourner à un angle précis','À mesurer la chaleur','À stocker des données','À amplifier le son'],0,'Il se positionne à un angle commandé, souvent entre 0° et 180°.'],
+['Qui est souvent considérée comme la première programmeuse de l’histoire ?',['Marie Curie','Ada Lovelace','Grace Hopper','Hedy Lamarr'],1,'Ada Lovelace a écrit, au XIXe siècle, un algorithme pour la machine analytique de Babbage.'],
+['En informatique, qu’est-ce qu’un « bug » ?',['Un virus volontaire','Une erreur dans un programme','Une mise à jour','Un câble défectueux'],1,'Un bug est une erreur de conception ou de code qui provoque un comportement inattendu.'],
+['Que fait la commande git commit ?',['Enregistre une version des modifications','Supprime le projet','Ouvre le navigateur','Compile le code'],0,'Elle enregistre un instantané des modifications dans l’historique du projet.'],
+['Quelle propriété CSS change la couleur du texte ?',['font-color','text-style','color','paint'],2,'La propriété color. background-color change la couleur de fond.'],
+['Que signifie le cadenas devant l’adresse d’un site ?',['Le site est gratuit','La connexion est chiffrée (HTTPS)','Le site est officiel','Le site est rapide'],1,'HTTPS chiffre la connexion, mais ne garantit pas que le site soit honnête.'],
+['Combien de bits y a-t-il dans un octet ?',['4','8','16','32'],1,'1 octet = 8 bits.'],
+['Pourquoi place-t-on une résistance en série avec une LED ?',['Pour la faire clignoter','Pour limiter le courant','Pour augmenter la tension','Pour la refroidir'],1,'Sans résistance, trop de courant peut griller la LED.'],
+['Quel langage est utilisé pour programmer une carte Arduino ?',['C/C++','COBOL','Swift','Ruby'],0,'Les programmes Arduino sont écrits dans un langage basé sur C/C++.'],
+['Quelle balise HTML correspond au plus grand titre ?',['<head>','<h6>','<title2>','<h1>'],3,'<h1> est le titre principal ; <h6> le plus petit.'],
+['Quel protocole attribue automatiquement une adresse IP à un appareil ?',['DNS','DHCP','FTP','SMTP'],1,'Le DHCP distribue automatiquement les adresses IP aux appareils du réseau.'],
+['À quoi sert le DNS ?',['À transformer les images en texte','À traduire les noms de domaine en adresses IP','À crypter les mots de passe','À accélérer les vidéos'],1,'Le DNS fait le lien entre un nom comme codrix.bj et l’adresse IP du serveur.'],
+['Combien d’octets compose une adresse IPv4 ?',['2','4','6','8'],1,'Une adresse IPv4 fait 32 bits, soit 4 octets (par exemple 192.168.1.10).'],
+['Quel est le rôle d’un point d’accès Wi-Fi ?',['Stocker les fichiers','Permettre aux appareils de se connecter sans fil au réseau','Refroidir les ordinateurs','Fabriquer des adresses e-mail'],1,'Il relie les appareils sans fil au réseau filaire et à Internet.'],
+['Que signifie LAN ?',['Large Access Network','Local Area Network','Low Antenna Node','Linked App Network'],1,'LAN = réseau local, par exemple celui d’une salle ou d’une maison.'],
+['Quel port est utilisé par défaut par HTTPS ?',['21','80','443','25'],2,'HTTPS utilise le port 443, et HTTP le port 80.'],
+['Comment appelle-t-on un programme qui apprend à partir de données pour faire des prédictions ?',['Un compilateur','Un modèle de machine learning','Un pilote','Un pare-feu'],1,'Le machine learning (apprentissage automatique) entraîne un modèle avec des exemples.'],
+['En IA, qu’est-ce qu’un « prompt » ?',['Une panne','L’instruction ou la question donnée à l’IA','Un type de processeur','Un mot de passe'],1,'Le prompt est la consigne qu’on écrit pour guider la réponse de l’IA.'],
+['Que veut dire GPT dans ChatGPT ?',['General Purpose Tool','Generative Pre-trained Transformer','Global Processing Terminal','Graphic Programming Technology'],1,'GPT = Generative Pre-trained Transformer.'],
+['Quand on dit qu’une IA « hallucine », que fait-elle ?',['Elle s’éteint','Elle invente une réponse fausse présentée comme vraie','Elle change de langue','Elle copie un site entier'],1,'Il faut donc toujours vérifier les informations importantes données par une IA.'],
+['Qui a imaginé un test pour juger si une machine peut imiter un humain dans une conversation ?',['Alan Turing','Steve Jobs','Isaac Newton','Tim Berners-Lee'],0,'Alan Turing, en 1950 : c’est le « test de Turing ».'],
+['Qu’est-ce que le phishing ?',['Un virus qui chauffe le PC','Une arnaque qui imite un site ou un message officiel pour voler des informations','Une sauvegarde automatique','Un jeu en ligne'],1,'Ne clique jamais sur un lien suspect et vérifie toujours l’adresse du site.'],
+['Quel mot de passe est le plus sûr ?',['123456','azerty','Ton prénom et ton année de naissance','Une longue phrase avec chiffres et symboles'],3,'Plus un mot de passe est long et imprévisible, plus il est difficile à deviner.'],
+['À quoi sert l’authentification à deux facteurs ?',['Ajouter une seconde preuve d’identité en plus du mot de passe','Changer de mot de passe chaque jour','Bloquer les publicités','Doubler la vitesse du réseau'],0,'Même si ton mot de passe est volé, le second facteur (code, application) protège ton compte.'],
+['Que signifie PWM en électronique ?',['Power Wire Module','Pulse Width Modulation','Phase Wave Motor','Parallel Wattage Meter'],1,'La modulation de largeur d’impulsion permet de régler la vitesse d’un moteur ou la luminosité d’une LED.'],
+['Quel composant électronique peut stocker temporairement une charge électrique ?',['La diode','Le condensateur','La LED','Le relais'],1,'Le condensateur se charge et se décharge, ce qui lisse le courant.'],
+['Le mot « robot » vient d’une pièce de théâtre tchèque de 1920. Que veut dire « robota » ?',['Machine','Travail forcé','Métal','Futur'],1,'Le mot vient du tchèque « robota », qui désigne un travail pénible.'],
+['Quelle tension fournit un port USB standard ?',['1,5 V','3 V','5 V','12 V'],2,'Un port USB standard fournit 5 volts.'],
+['Que mesure un capteur LDR ?',['La distance','La lumière','Le son','L’humidité'],1,'Une LDR est une résistance dont la valeur change selon la lumière reçue.'],
+['Quel symbole commence un commentaire sur une ligne en JavaScript ?',['//','##','--','%%'],0,'Tout ce qui suit // sur la ligne est ignoré par le programme.'],
+['En Python, que fait print("Bonjour") ?',['Efface l’écran','Affiche Bonjour','Ouvre un fichier','Arrête le programme'],1,'print() affiche un texte à l’écran.'],
+['Que vaut 5 % 2 dans la plupart des langages de programmation ?',['0','1','2','2,5'],1,'% donne le reste de la division : 5 = 2×2 + 1.'],
+['Qu’est-ce qu’un algorithme ?',['Un virus','Une suite d’instructions pour résoudre un problème','Un type de câble','Une marque d’ordinateur'],1,'Une recette de cuisine est un bon exemple d’algorithme.'],
+['Que veut dire « open source » ?',['Le logiciel est toujours gratuit','Son code source est accessible et modifiable selon une licence','Il fonctionne sans Internet','Il est réservé aux experts'],1,'Le code est public : chacun peut le lire, l’améliorer et le partager selon la licence.'],
+['À quoi sert GitHub ?',['À héberger du code et collaborer avec Git','À envoyer des e-mails','À éditer des vidéos','À vendre des téléphones'],0,'GitHub héberge des projets Git et permet de travailler à plusieurs, ou de publier un site.'],
+['Quelle est la capitale officielle du Bénin ?',['Cotonou','Porto-Novo','Parakou','Abomey-Calavi'],1,'Porto-Novo est la capitale officielle, Cotonou la capitale économique.'],
+['Comment s’appelle la ville de l’innovation développée près de Cotonou, que le club a visitée ?',['Sèmè City','Tech Valley','Bénin Silicon','Cotonou Hub'],0,'Sèmè City est un projet d’écosystème dédié à l’innovation, à Sèmè-Podji.'],
+['Que veut dire RAM ?',['Read Any Media','Random Access Memory','Rapid Action Module','Remote Application Manager'],1,'La RAM est la mémoire vive : elle garde les données en cours d’utilisation.'],
+['Dans quelle unité mesure-t-on la fréquence ?',['Hertz','Newton','Pascal','Lumen'],0,'Le hertz (Hz) compte les cycles par seconde, comme la fréquence d’un processeur.'],
+['Qu’est-ce qu’un pixel ?',['Un type de câble','Le plus petit point d’une image numérique','Un langage de programmation','Un virus'],1,'Une image est une grille de pixels, chacun avec sa couleur.'],
+['Quel est le rôle du processeur (CPU) ?',['Stocker les photos','Exécuter les instructions des programmes','Afficher l’image à l’écran','Refroidir l’ordinateur'],1,'Le CPU est le cerveau de l’ordinateur : il exécute les instructions.']];
+function en(){return window.__en}
+function pad(n){return ('0'+n).slice(-2)}
+function ks(dt){return dt.getFullYear()+'-'+pad(dt.getMonth()+1)+'-'+pad(dt.getDate())}
+var d=new Date(),key=ks(d),yest=ks(new Date(d.getTime()-864e5)),n=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5),it=B[n%B.length];
+var S={last:'',streak:0,good:0,doneKey:'',pick:-1};try{S=Object.assign(S,JSON.parse(localStorage.getItem('codrix-quiz')||'{}'))}catch(e){}
+if(S.last&&S.last!==key&&S.last!==yest)S.streak=0;
+var qs=document.getElementById('qs'),qt=document.getElementById('qt'),qo=document.getElementById('qo'),qe=document.getElementById('qe');
+function save(){try{localStorage.setItem('codrix-quiz',JSON.stringify(S))}catch(e){}}
+function lab(){qs.textContent=(en()?'Streak: ':'Série : ')+S.streak+(en()?(S.streak>1?' days':' day'):(S.streak>1?' jours':' jour'));qt.textContent=(en()?'Correct answers: ':'Bonnes réponses : ')+S.good}
+function render(){qq.textContent=it[0];qo.innerHTML='';var done=S.doneKey===key;
+it[1].forEach(function(o,i){var bt=document.createElement('button');bt.type='button';bt.textContent=o;if(done){bt.disabled=true;if(i===it[2])bt.className='ok';else if(i===S.pick)bt.className='bad'}else bt.addEventListener('click',function(){answer(i)});qo.appendChild(bt)});
+qe.textContent=done?((S.pick===it[2]?'✔ ':'✘ ')+it[3]+(en()?' Come back tomorrow for a new question!':' Reviens demain pour une nouvelle question !')):'';lab()}
+function answer(i){S.doneKey=key;S.pick=i;if(i===it[2])S.good++;S.streak=(S.last===yest?S.streak:0)+1;S.last=key;save();render()}
+render();
 })();
 </script>
 </body>
